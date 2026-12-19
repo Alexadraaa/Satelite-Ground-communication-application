@@ -1,3 +1,7 @@
+satellite
 try_parser
+try_builder
+try_hex
+try_engine
 *.o
-unused/
+*.zip

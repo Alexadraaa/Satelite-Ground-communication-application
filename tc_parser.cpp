@@ -18,11 +18,6 @@ constexpr std::size_t SourceIdOffset       = ServiceSubtypeOffset + octetsOf(Ser
 static_assert(SourceIdOffset + SourceIdSize == PacketHeaderSize + TcDataFieldHeaderSize,
               "the Data Field Header fields must add up to TcDataFieldHeaderSize");
 
-//two bytes, most significant byte first
-uint16_t readWord(const Bytes& b, std::size_t i) {
-    return static_cast<uint16_t>((b[i] << 8) | b[i + 1]);
-}
-
 ParseResult fail(ParseResult r, TelecommandAcceptanceFailureCode code) {
     r.ok = false;
     r.failure = code;

@@ -1,0 +1,18 @@
+[08 00 C0 01 00 09 10 01 01 00 18 00 C0 01 DE AD]     - Acc Success TM_1_1 emitted
+[08 00 C0 02 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 03 00 09 10 01 07 00 18 00 C0 01 DE AD]     - Exe Success TM_1_7 emitted
+[08 00 C0 04 00 09 10 01 01 00 18 00 C0 01 DE AD]     - Acc Success TM_1_1 emitted
+[08 00 C0 05 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 06 00 09 10 01 07 00 18 00 C0 01 DE AD]     - Exe Success TM_1_7 emitted
+[08 00 C0 07 00 09 10 01 01 00 18 00 C0 01 DE AD]     - Acc Success TM_1_1 emitted
+[08 00 C0 08 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 09 00 09 10 01 07 00 18 00 C0 01 DE AD]     - Exe Success TM_1_7 emitted
+[08 00 C0 0A 00 09 10 01 01 00 18 00 C0 04 DE AD]     - Acc Success TM_1_1 emitted
+[08 00 C0 0B 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 0C 00 09 10 01 07 00 18 00 C0 04 DE AD]     - Exe Success TM_1_7 emitted
+[08 00 C0 0D 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 0E 00 09 10 01 07 00 18 00 C0 05 DE AD]     - Exe Success TM_1_7 emitted
+[08 00 C0 0F 00 0A 10 01 02 00 00 00 00 00 0B DE AD]  - Acc Failure TM_1_2 emitted - undecodable input, not valid hexadecimal (code 11)
+[08 00 C0 10 00 09 10 01 01 00 18 00 C0 07 DE AD]     - Acc Success TM_1_1 emitted
+[08 00 C0 11 00 05 10 11 02 00 DE AD]                 - Tm "Link Connection Report" TM_17_2 emitted
+[08 00 C0 12 00 09 10 01 07 00 18 00 C0 07 DE AD]     - Exe Success TM_1_7 emitted

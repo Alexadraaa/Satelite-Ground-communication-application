@@ -1,0 +1,12 @@
+Test files for the satellite. Each NAME.txt is an input file, NAME.expected is the output the program must print.
+The expected output was produced by a separate model written from the PUS standard, not from the program's code.
+
+01_exercise_example            the exercise's own example (3 TMs)
+02_ack_all_16_values           TC(17,1) with every Ack value 0..F
+03_every_failure_cause         one or more lines for each failure code 1..11 (code 0 is never produced)
+04_multiple_faults_order       lines with two faults at once: which cause is reported first
+05_header_fields               other APIDs, sequence flags and counts, Source IDs (the TM copies the TC's Packet ID and Packet Sequence Control)
+06_ack_start_progress_ignored  Ack bits for start and progress of execution: no report, only acceptance / execution success
+07_mixed_session               120 lines: good, unknown service, unknown subtype, blank, wrong checksum
+08_counter_wraps_at_16384      16399 telecommands: the Source Sequence Count goes FF FF, then C0 00
+09_formatting_crlf_bom_blanks  Windows line ends, byte order mark, blank lines, tabs, no spaces, lowercase (rejected)

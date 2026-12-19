@@ -99,12 +99,12 @@ constexpr uint8_t TcPacketPusVersionNumber      = 1;      // users of this Stand
 
 // Ack: which success reports are requested. Failure reports are always generated; all zeros = none.
 // The standard numbers bits from the left (Bit-0 is the most significant bit), so in the 4-bit
-// Ack field: bit 0 (MSB) = completion ... bit 3 (LSB) = acceptance.
+// Ack field: bit 0 (MSB) = execution success ... bit 3 (LSB) = acceptance.
 constexpr uint8_t AckNone                  = 0x0;
 constexpr uint8_t AckAcceptance            = 0x1;   // bit 3: acknowledge acceptance of the packet
 constexpr uint8_t AckStartOfExecution      = 0x2;   // bit 2
 constexpr uint8_t AckProgressOfExecution   = 0x4;   // bit 1
-constexpr uint8_t AckCompletionOfExecution = 0x8;   // bit 0
+constexpr uint8_t AckExecutionSuccess      = 0x8;   // bit 0
 
 constexpr unsigned TcDataFieldHeaderMandatoryBits =
     CcsdsSecondaryHeaderFlagBits + TcPacketPusVersionNumberBits + AckBits +
@@ -184,9 +184,9 @@ static_assert(extractField(0x19, CcsdsSecondaryHeaderFlagShift, CcsdsSecondaryHe
               static_cast<uint16_t>(CcsdsSecondaryHeaderFlagValue));
 static_assert(extractField(0x19, TcPacketPusVersionNumberShift, TcPacketPusVersionNumberBits) ==
               TcPacketPusVersionNumber);
-static_assert(extractField(0x19, AckShift, AckBits) == (AckAcceptance | AckCompletionOfExecution));
+static_assert(extractField(0x19, AckShift, AckBits) == (AckAcceptance | AckExecutionSuccess));
 static_assert(extractField(0x11, AckShift, AckBits) == AckAcceptance, "0001: acceptance only");
-static_assert(extractField(0x18, AckShift, AckBits) == AckCompletionOfExecution, "1000: completion only");
+static_assert(extractField(0x18, AckShift, AckBits) == AckExecutionSuccess, "1000: execution success only");
 static_assert(insertField(TmSourcePacketPusVersionNumber, TmSourcePacketPusVersionNumberShift,
                           TmSourcePacketPusVersionNumberBits) == 0x10);
 

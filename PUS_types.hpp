@@ -6,7 +6,7 @@
 #include <cstddef>
 #include <cstdint>
 
-#include "PUS_layout.hpp"  
+#include "PUS_layout.hpp"   // also provides Bytes
 
 namespace pus {
 
@@ -20,7 +20,7 @@ constexpr uint16_t MissionApplicationProcessId = 0;
 constexpr uint8_t TelecommandVerificationServiceType         = 1;
 constexpr uint8_t TelecommandAcceptanceReportSuccess         = 1;   // (1,1)
 constexpr uint8_t TelecommandAcceptanceReportFailure         = 2;   // (1,2)
-constexpr uint8_t TelecommandExecutionCompletedReportSuccess = 7;   // (1,7)
+constexpr uint8_t TelecommandExecutionReportSuccess          = 7;   // (1,7)
 
 //Source data of (1,1) and (1,7): Telecommand Packet ID (2 bytes) + Packet Sequence Control (2 bytes),
 //copied from the header of the telecommand the report refers to.
